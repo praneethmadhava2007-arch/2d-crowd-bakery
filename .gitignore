@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Deployment configuration
+.vercel/
+
+# Build output
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
