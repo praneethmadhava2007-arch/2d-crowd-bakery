@@ -36,9 +36,49 @@
         </section>
 
         <button id="stockButton">Stock the Bakery!</button>
+        <div id="triviaBox" hidden>
+
+    <h3>Answer the Trivia Question</h3>
+
+    <p id="questionText"></p>
+
+    <input
+        type="text"
+        id="answerInput"
+        placeholder="Enter your answer"
+    >
+
+    <button id="submitAnswerButton">Submit Answer</button>
+
+    <p id="feedback"></p>
+
+</div>
+<div id="suggestionBox" hidden>
+
+    <h3>Suggest Something for Our Bakery!</h3>
+
+    <p>What would you like to see in our bakery?</p>
+
+    <textarea
+        id="suggestionInput"
+        placeholder="Example: Chocolate croissant"
+        rows="4"
+    ></textarea>
+
+    <button id="submitSuggestionButton">
+        Submit Suggestion
+    </button>
+
+    <p id="suggestionFeedback"></p>
+
+</div>
     </main>
 
-    <script src="script.js"></script>
+    <!-- Load Supabase JavaScript library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Load our application JavaScript -->
+<script src="script.js"></script>
 
 </body>
 </html>
