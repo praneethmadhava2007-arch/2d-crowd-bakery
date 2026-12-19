@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2D Crowd-Sourced Bakery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Our Bakery</h1>
+        <p>A bakery built by the community!</p>
+    </header>
+
+    <main>
+        <section class="bakery">
+            <h2>Our Bakery</h2>
+
+            <div class="shelves">
+                <div class="shelf">
+                    <p>Empty Shelf</p>
+                </div>
+
+                <div class="shelf">
+                    <p>Empty Shelf</p>
+                </div>
+            </div>
+
+            <div class="counter">
+                <p>Bakery Counter</p>
+            </div>
+        </section>
+
+        <button id="stockButton">Stock the Bakery!</button>
+        <div id="triviaBox" hidden>
+
+    <h3>Answer the Trivia Question</h3>
+
+    <p id="questionText"></p>
+
+    <input
+        type="text"
+        id="answerInput"
+        placeholder="Enter your answer"
+    >
+
+    <button id="submitAnswerButton">Submit Answer</button>
+
+    <p id="feedback"></p>
+
+</div>
+<div id="suggestionBox" hidden>
+
+    <h3>Suggest Something for Our Bakery!</h3>
+
+    <p>What would you like to see in our bakery?</p>
+
+    <textarea
+        id="suggestionInput"
+        placeholder="Example: Chocolate croissant"
+        rows="4"
+    ></textarea>
+
+    <button id="submitSuggestionButton">
+        Submit Suggestion
+    </button>
+
+    <p id="suggestionFeedback"></p>
+
+</div>
+    </main>
+
+    <!-- Load Supabase JavaScript library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Load our application JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
