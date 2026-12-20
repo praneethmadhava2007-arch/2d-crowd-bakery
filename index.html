@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,34 +12,92 @@
 
 <body>
 
-    <header>
-        <h1>Welcome to Our Bakery</h1>
-        <p>A bakery built by the community!</p>
+    <header class="main-header">
+        <div>
+            <h1>2D Crowd-Sourced Bakery</h1>
+            <p>A little bakery built by everyone!</p>
+        </div>
     </header>
 
     <main>
+
         <section class="bakery">
-            <h2>Our Bakery</h2>
 
-            <div class="shelves">
-                <div class="shelf">
-                    <p>Empty Shelf</p>
-                </div>
-
-                <div class="shelf">
-                    <p>Empty Shelf</p>
-                </div>
+            <div class="bakery-title">
+                <h2>Welcome to Our Bakery</h2>
+                <p>Freshly baked happiness, made together.</p>
             </div>
 
-            <div class="counter">
-                <p>Bakery Counter</p>
+            <!-- Bakery Interior -->
+            <div class="bakery-interior">
+
+                <!-- Shelves -->
+                <div class="bakery-shelves">
+
+                    <div class="shelf-section">
+                        <h3>Fresh From The Oven</h3>
+
+                        <div class="shelf">
+                            <span>🥐</span>
+                            <span>🥖</span>
+                            <span>🍞</span>
+                            <span>🥯</span>
+                        </div>
+                    </div>
+
+                    <div class="shelf-section">
+                        <h3>Sweet Collection</h3>
+
+                        <div class="shelf">
+                            <span>🧁</span>
+                            <span>🍩</span>
+                            <span>🍪</span>
+                            <span>🍰</span>
+                        </div>
+                    </div>
+
+                    <div class="shelf-section">
+                        <h3>Special Treats</h3>
+
+                        <div class="shelf">
+                            <span>🥧</span>
+                            <span>🎂</span>
+                            <span>🍫</span>
+                            <span>🍮</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bakery Counter -->
+                <div class="counter">
+
+                    <div class="counter-items">
+                        <span>🍰</span>
+                        <span>🧁</span>
+                        <span>🍪</span>
+                        <span>🥤</span>
+                    </div>
+
+                    <h3>Bakery Counter</h3>
+
+                    <p>Choose your favourite treats!</p>
+
+                </div>
+
             </div>
+
         </section>
 
-        <button id="stockButton">Stock the Bakery!</button>
+        <!-- Stock Button -->
+        <button id="stockButton">
+            Stock the Bakery!
+        </button>
+
     </main>
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
