@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cake Studio | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <header class="admin-header">
+        <div class="admin-brand">
+            <div class="admin-logo">C</div>
+            <div>
+                <h1>Cake Studio</h1>
+                <p>ADMINISTRATION PANEL</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin-container">
+
+        <!-- ADMIN LOGIN -->
+
+        <section id="loginSection" class="login-card">
+
+            <h2>Admin Login</h2>
+
+            <p>Sign in to manage bakery suggestions.</p>
+
+            <form id="loginForm">
+
+                <label for="emailInput">Email Address</label>
+
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="Enter admin email"
+                    required
+                >
+
+                <label for="passwordInput">Password</label>
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+            </form>
+
+            <p id="loginFeedback"></p>
+
+        </section>
+
+
+        <!-- ADMIN DASHBOARD -->
+
+        <section id="dashboardSection" hidden>
+
+            <div class="dashboard-heading">
+
+                <div>
+                    <h2>Bakery Dashboard</h2>
+                    <p>Manage community suggestions.</p>
+                </div>
+
+                <button id="logoutButton" class="logout-button">
+                    Logout
+                </button>
+
+            </div>
+
+
+            <!-- DASHBOARD STATISTICS -->
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3 id="totalCount">0</h3>
+                    <p>Total Suggestions</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="pendingCount">0</h3>
+                    <p>Pending</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="approvedCount">0</h3>
+                    <p>Approved</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="rejectedCount">0</h3>
+                    <p>Rejected</p>
+                </div>
+
+            </div>
+
+
+            <!-- SUGGESTION MANAGEMENT -->
+
+            <div class="suggestions-section">
+
+                <div class="suggestions-heading">
+
+                    <h2>Community Suggestions</h2>
+
+                    <button id="refreshButton">
+                        Refresh
+                    </button>
+
+                </div>
+
+                <p id="dashboardFeedback"></p>
+
+                <div id="suggestionsList">
+
+                    <!-- Suggestions will be loaded here using JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SUPABASE LIBRARY -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- ADMIN JAVASCRIPT -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>
