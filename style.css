@@ -900,3 +900,19 @@ textarea:focus {
     overflow-wrap: anywhere;
     text-align: center;
 }
+/* Community-requested 2D biscuit */
+.bakery-item.biscuit {
+    width: 48px;
+    height: 30px;
+    flex: 0 0 auto;
+    display: inline-block;
+    border: 3px solid #a45c27;
+    border-radius: 40% 35% 40% 35%;
+    background:
+        radial-gradient(circle at 25% 30%, #75401d 0 2px, transparent 3px),
+        radial-gradient(circle at 65% 25%, #75401d 0 2px, transparent 3px),
+        radial-gradient(circle at 45% 70%, #75401d 0 2px, transparent 3px),
+        radial-gradient(circle at 80% 65%, #75401d 0 2px, transparent 3px),
+        linear-gradient(135deg, #f5d28b, #d99a48);
+    box-shadow: inset 0 0 5px #b87935, 0 2px 3px #00000030;
+}
