@@ -1,84 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>2D Crowd-Sourced Bakery</title>
+    <title>Cake Studio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Welcome to Our Bakery</h1>
-        <p>A bakery built by the community!</p>
+    <!-- Main Header -->
+    <header class="main-header">
+
+        <div class="brand">
+            <div class="brand-logo">C*</div>
+
+            <div class="brand-text">
+                <h1>Cake Studio</h1>
+                <p>BAKED WITH LOVE. BUILT BY EVERYONE.</p>
+            </div>
+        </div>
+
+        <div class="header-badge">
+            COMMUNITY BAKERY
+        </div>
+
     </header>
 
+
     <main>
-        <section class="bakery">
-            <h2>Our Bakery</h2>
 
-            <div class="shelves">
-                <div class="shelf">
-                    <p>Empty Shelf</p>
-                </div>
+        <!-- Welcome Section -->
+        <section class="welcome-section">
 
-                <div class="shelf">
-                    <p>Empty Shelf</p>
-                </div>
-            </div>
+            <p class="eyebrow">A LITTLE PLACE FOR BIG IDEAS</p>
 
-            <div class="counter">
-                <p>Bakery Counter</p>
-            </div>
+            <h2>Welcome to our little corner of happiness.</h2>
+
+            <p>
+                Every shelf has a story. Every creation starts with you.
+            </p>
+
         </section>
 
-        <button id="stockButton">Stock the Bakery!</button>
+
+        <!-- Main Bakery Environment -->
+        <section class="bakery-scene">
+
+            <!-- Interior Header -->
+            <div class="scene-header">
+
+                <div>
+                    <h2>Our Bakery</h2>
+                    <p>Fresh ideas are always welcome.</p>
+                </div>
+
+                <span class="open-status">
+                    ● OPEN TODAY
+                </span>
+
+            </div>
+
+
+            <!-- Bakery Interior -->
+            <div class="bakery-interior">
+
+
+                <!-- Back Wall -->
+                <div class="bakery-wall">
+
+                    <!-- Decorative Wall Heading -->
+                    <div class="wall-heading">
+                        <span>MADE FRESH DAILY</span>
+                    </div>
+
+
+                    <!-- Bakery Shelves -->
+                    <div class="shelves-area">
+
+                        <div class="shelf" id="shelf1">
+                            <div class="bakery-item">🥐</div>
+                            <div class="bakery-item">🥯</div>
+                            <div class="bakery-item">🍞</div>
+                        </div>
+
+                        <div class="shelf" id="shelf2">
+                            <div class="bakery-item">🧁</div>
+                            <div class="bakery-item">🍩</div>
+                            <div class="bakery-item">🍪</div>
+                        </div>
+
+                        <div class="shelf" id="shelf3">
+                            <div class="bakery-item">🎂</div>
+                            <div class="bakery-item">🍰</div>
+                            <div class="bakery-item">🥧</div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Menu Board -->
+                    <div class="menu-board">
+
+                        <h3>Today's Menu</h3>
+
+                        <p>Something wonderful is baking...</p>
+
+                        <div class="menu-decoration">✦ ✦ ✦</div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Bakery Floor -->
+                <div class="bakery-floor">
+
+
+                    <!-- Glass Display Cabinet -->
+                    <div class="display-area">
+
+                        <div class="display-heading">
+                            FRESH FROM THE OVEN
+                        </div>
+
+                        <div class="display-case">
+
+                            <div class="glass-panel">
+
+                                <p>Our display is waiting for treats!</p>
+
+                            </div>
+
+                            <div class="display-base"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Checkout Counter -->
+                    <div class="counter-area">
+
+                        <div class="counter">
+
+                            <div class="counter-top">
+
+                                <span>Checkout-counter</span>
+
+                            </div>
+
+                            <div class="counter-body">
+
+                                <div class="counter-decoration"></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Community Interaction -->
+        <section class="community-section">
+
+            <p class="eyebrow">BE PART OF OUR STORY</p>
+
+            <h2>What should we bake next?</h2>
+
+            <p>
+                Answer a fun question and suggest something
+                you'd love to see in our bakery.
+            </p>
+
+            <button id="stockButton">
+                ✦ Stock the Bakery!
+            </button>
+
+        </section>
+
+
+        <!-- Public Community Suggestions -->
+        <section class="public-suggestions-section">
+
+            <div class="suggestions-heading">
+
+                <p class="eyebrow">MADE BY OUR COMMUNITY</p>
+
+                <h2>Community Creations</h2>
+
+                <p>
+                    Your ideas make our bakery special.
+                    Explore what our community wants to bake next!
+                </p>
+
+            </div>
+
+
+            <!-- Suggestions Loaded from Supabase -->
+            <div id="publicSuggestionsList" class="suggestions-grid">
+
+                <p>Loading community suggestions...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Trivia Section -->
         <div id="triviaBox" hidden>
 
-    <h3>Answer the Trivia Question</h3>
+            <h3>Answer the Trivia Question</h3>
 
-    <p id="questionText"></p>
+            <p id="questionText"></p>
 
-    <input
-        type="text"
-        id="answerInput"
-        placeholder="Enter your answer"
-    >
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Enter your answer"
+            >
 
-    <button id="submitAnswerButton">Submit Answer</button>
+            <button id="submitAnswerButton">
+                Submit Answer
+            </button>
 
-    <p id="feedback"></p>
+            <p id="feedback"></p>
 
-</div>
-<div id="suggestionBox" hidden>
+        </div>
 
-    <h3>Suggest Something for Our Bakery!</h3>
 
-    <p>What would you like to see in our bakery?</p>
+        <!-- Suggestion Submission Section -->
+        <div id="suggestionBox" hidden>
 
-    <textarea
-        id="suggestionInput"
-        placeholder="Example: Chocolate croissant"
-        rows="4"
-    ></textarea>
+            <h2>Suggest Something for Our Bakery!</h2>
 
-    <button id="submitSuggestionButton">
-        Submit Suggestion
-    </button>
+            <p>What would you like to see in our bakery?</p>
 
-    <p id="suggestionFeedback"></p>
+            <textarea
+                id="suggestionInput"
+                placeholder="Example: Chocolate croissant"
+                rows="4"
+            ></textarea>
 
-</div>
+            <button id="submitSuggestionButton">
+                Submit Suggestion
+            </button>
+
+            <p id="suggestionFeedback"></p>
+
+        </div>
+
     </main>
 
-    <!-- Load Supabase JavaScript library -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<!-- Load our application JavaScript -->
-<script src="script.js"></script>
+    <!-- Supabase Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Application JavaScript -->
+    <script src="script.js"></script>
 
 </body>
+
 </html>

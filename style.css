@@ -1,85 +1,902 @@
-/* General page styling */
+/* =========================================
+   1. GLOBAL STYLING
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5e6ca;
-    color: #4b2e1f;
-    text-align: center;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: #f7f3e9;
+    color: #35483d;
+    line-height: 1.6;
 }
 
-/* Header */
-header {
-    background-color: #8b4513;
-    color: white;
-    padding: 25px;
+h1, h2, h3 {
+    line-height: 1.3;
 }
 
-header h1 {
-    margin-bottom: 10px;
-}
 
-/* Bakery section */
-.bakery {
-    width: 80%;
-    max-width: 900px;
-    margin: 35px auto;
-    padding: 30px;
-    background-color: #fff8e7;
-    border: 5px solid #8b4513;
-    border-radius: 15px;
-}
+/* =========================================
+   2. MAIN HEADER
+========================================= */
 
-.bakery h2 {
-    margin-bottom: 25px;
-}
-
-/* Shelves container */
-.shelves {
+.main-header {
+    background: #344b3e;
+    color: #fffaf0;
+    padding: 20px 8%;
     display: flex;
-    justify-content: space-around;
-    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
-/* Individual shelf */
-.shelf {
-    width: 40%;
-    min-height: 150px;
-    background-color: #deb887;
-    border: 8px solid #8b4513;
-    border-bottom-width: 14px;
-    border-radius: 5px;
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-logo {
+    width: 52px;
+    height: 52px;
+    background: #e8bd8b;
+    color: #26382d;
+    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
 }
 
-/* Bakery counter */
-.counter {
-    margin-top: 35px;
+.brand-text h1 {
+    font-size: 26px;
+    font-family: Georgia, serif;
+}
+
+.brand-text p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.header-badge {
+    border: 1px solid #e8bd8b;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   3. WELCOME SECTION
+========================================= */
+
+.welcome-section {
+    text-align: center;
+    padding: 65px 20px 40px;
+}
+
+.eyebrow {
+    color: #b87950;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 15px;
+}
+
+.welcome-section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 12px;
+}
+
+.welcome-section > p:last-child {
+    color: #77796e;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   4. BAKERY SCENE CONTAINER
+========================================= */
+
+.bakery-scene {
+    width: 90%;
+    max-width: 1150px;
+    margin: 20px auto 45px;
+    background: #fffdf6;
     padding: 25px;
-    background-color: #a0522d;
-    color: white;
-    border-radius: 8px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(52, 75, 62, 0.12);
 }
 
-/* Button */
-button {
-    padding: 15px 30px;
-    background-color: #d2691e;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 18px;
-    cursor: pointer;
+.scene-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    gap: 15px;
+}
+
+.scene-header h2 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.scene-header p {
+    color: #858578;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.open-status {
+    background: #e7f0e4;
+    color: #537b52;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   5. BAKERY INTERIOR
+========================================= */
+
+.bakery-interior {
+    overflow: hidden;
+    border-radius: 12px;
+    border: 5px solid #8b684b;
+    background: #d9c4a2;
+}
+
+
+/* =========================================
+   6. BACK WALL
+========================================= */
+
+.bakery-wall {
+    min-height: 390px;
+    padding: 25px;
+    background-color: #dce5d3;
+    position: relative;
+}
+
+.wall-heading {
+    text-align: center;
+    color: #65765d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
     margin-bottom: 30px;
 }
 
+
+/* =========================================
+   7. WOODEN SHELVES
+========================================= */
+
+.shelves-area {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 10px 15px;
+}
+
+.shelf {
+    width: 27%;
+    min-width: 160px;
+    min-height: 130px;
+    background: #f6ebd8;
+    border: 4px solid #98704d;
+    border-bottom: 13px solid #765239;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 8px 12px rgba(70, 52, 35, 0.15);
+}
+
+.shelf p {
+    color: #9a8268;
+    font-size: 13px;
+}
+
+.bakery-item {
+    font-size: 27px;
+}
+
+
+/* =========================================
+   8. MENU BOARD
+========================================= */
+
+.menu-board {
+    width: 200px;
+    margin: 25px auto 0;
+    padding: 15px;
+    background: #435849;
+    color: #fff8e9;
+    text-align: center;
+    border: 5px solid #a77b55;
+    border-radius: 5px;
+}
+
+.menu-board h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.menu-board p {
+    font-size: 12px;
+}
+
+.menu-decoration {
+    color: #e8bd8b;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   9. BAKERY FLOOR
+========================================= */
+
+.bakery-floor {
+    min-height: 260px;
+    background: #c69b73;
+    border-top: 10px solid #98704d;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   10. DISPLAY CASE
+========================================= */
+
+.display-area {
+    width: 42%;
+    min-width: 230px;
+}
+
+.display-heading {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #fffaf0;
+    margin-bottom: 12px;
+}
+
+.display-case {
+    border: 4px solid #92765e;
+    border-radius: 12px 12px 4px 4px;
+    overflow: hidden;
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.15);
+}
+
+.glass-panel {
+    height: 135px;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.85),
+        rgba(218, 237, 230, 0.7)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+}
+
+.glass-panel::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    width: 18%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.35);
+    transform: skewX(-15deg);
+}
+
+.glass-panel p {
+    font-size: 14px;
+    color: #718078;
+    position: relative;
+    z-index: 1;
+}
+
+.display-base {
+    height: 25px;
+    background: #765b48;
+}
+
+
+/* =========================================
+   11. CHECKOUT COUNTER
+========================================= */
+
+.counter-area {
+    width: 38%;
+    min-width: 220px;
+}
+
+.counter-top {
+    background: #536c54;
+    color: #fffaf0;
+    text-align: center;
+    padding: 13px;
+    border-radius: 8px 8px 0 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.counter-body {
+    height: 105px;
+    background: #ad7555;
+    border: 4px solid #80573e;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter-decoration {
+    width: 60px;
+    height: 60px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   12. COMMUNITY INTERACTION
+========================================= */
+
+.community-section {
+    text-align: center;
+    padding: 45px 20px 55px;
+}
+
+.community-section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 3vw, 32px);
+    margin-bottom: 12px;
+}
+
+.community-section > p:not(.eyebrow) {
+    color: #858578;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   13. BUTTONS
+========================================= */
+
+button {
+    background: #c17b50;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px 8px;
+    transition: 0.3s;
+}
+
 button:hover {
-    background-color: #8b4513;
+    background: #945b3a;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   14. PUBLIC COMMUNITY SUGGESTIONS
+========================================= */
+
+.public-suggestions-section {
+    width: 90%;
+    max-width: 1050px;
+    margin: 45px auto 60px;
+    padding: 45px 35px;
+    background: #fffdf6;
+    border: 1px solid #e8ddc9;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(52, 75, 62, 0.09);
+}
+
+.suggestions-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.suggestions-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 34px);
+    color: #344b3e;
+    margin-bottom: 12px;
+}
+
+.suggestions-heading > p:last-child {
+    font-size: 15px;
+    color: #817568;
+    line-height: 1.7;
+}
+
+.suggestions-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 20px;
+}
+
+.public-suggestion-card {
+    background: #ffffff;
+    border: 1px solid #eadfce;
+    border-left: 4px solid #c69b73;
+    border-radius: 12px;
+    padding: 23px;
+    box-shadow: 0 5px 15px rgba(60, 45, 30, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.public-suggestion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(60, 45, 30, 0.11);
+}
+
+.public-suggestion-card p {
+    font-size: 17px;
+    font-weight: 600;
+    color: #344b3e;
+    line-height: 1.5;
+    margin-bottom: 17px;
+    overflow-wrap: anywhere;
+}
+
+.suggestion-status {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+/* Pending - Yellow */
+
+.status-pending {
+    background: #fff0c2;
+    color: #896313;
+}
+
+/* Added - Green */
+
+.status-added {
+    background: #d9f2df;
+    color: #23683e;
+}
+
+/* Rejected - Red */
+
+.status-rejected {
+    background: #ffe0e0;
+    color: #a52e35;
+}
+
+.suggestions-grid > p {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 25px;
+    color: #817568;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   15. TRIVIA AND SUGGESTION BOXES
+========================================= */
+
+#triviaBox,
+#suggestionBox {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fffdf6;
+    border: 2px solid #b7c5a9;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(52, 75, 62, 0.07);
+}
+
+#triviaBox h3,
+#suggestionBox h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #344b3e;
+}
+
+#triviaBox p,
+#suggestionBox p {
+    font-size: 15px;
+    color: #77796e;
+}
+
+input,
+textarea {
+    width: 90%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #b8b8a7;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #35483d;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #8b684b;
+    box-shadow: 0 0 0 3px rgba(139, 104, 75, 0.12);
+}
+
+
+/* =========================================
+   16. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 650px) {
+
+    .main-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .brand-text h1 {
+        font-size: 21px;
+    }
+
+    .welcome-section {
+        padding: 40px 15px 25px;
+    }
+
+    .welcome-section h2 {
+        font-size: 27px;
+    }
+
+    .scene-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bakery-scene {
+        width: 95%;
+        padding: 12px;
+    }
+
+    .bakery-wall {
+        padding: 18px 12px;
+    }
+
+    .shelf {
+        width: 100%;
+    }
+
+    .display-area,
+    .counter-area {
+        width: 100%;
+    }
+
+    .public-suggestions-section {
+        width: 95%;
+        margin: 30px auto;
+        padding: 28px 18px;
+    }
+
+    .suggestions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .public-suggestion-card {
+        padding: 20px;
+    }
+
+    #triviaBox,
+    #suggestionBox {
+        width: 95%;
+        padding: 22px 15px;
+    }
+
+}
+/* =========================================
+   COMMUNITY SUGGESTIONS BOARD
+========================================= */
+
+.public-suggestions-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 45px;
+    background: #fffdf6;
+    border: 3px solid #b7c5a9;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(52, 75, 62, 0.12);
+}
+
+.suggestions-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.suggestions-heading .eyebrow {
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.suggestions-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #344b3e;
+    margin-bottom: 12px;
+}
+
+.suggestions-heading p:last-child {
+    font-size: 17px;
+    color: #766b5d;
+}
+
+/* Suggestions container */
+
+.suggestions-grid {
+    background: #f5f3e9;
+    border: 2px solid #d9dfcf;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual suggestion */
+
+.public-suggestion-card {
+    background: #ffffff;
+    border: 1px solid #e1d5c3;
+    border-left: 6px solid #8a9b7b;
+    border-radius: 12px;
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(52, 75, 62, 0.07);
+    transition: 0.25s ease;
+}
+
+.public-suggestion-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(52, 75, 62, 0.12);
+}
+
+/* Suggestion text */
+
+.public-suggestion-card p {
+    color: #344b3e;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Status badge */
+
+.suggestion-status {
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Pending */
+
+.status-pending {
+    background: #fff0bd;
+    color: #805b0c;
+    border: 1px solid #e9cf75;
+}
+
+/* Added */
+
+.status-added {
+    background: #d8f1df;
+    color: #21643a;
+    border: 1px solid #a4d5b1;
+}
+
+/* Rejected */
+
+.status-rejected {
+    background: #ffe0e0;
+    color: #a52e35;
+    border: 1px solid #e9aaaa;
+}
+
+/* Empty state */
+
+.suggestions-grid > p {
+    text-align: center;
+    font-size: 17px;
+    color: #766b5d;
+    padding: 20px;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    .public-suggestions-section {
+        width: 94%;
+        padding: 25px 15px;
+    }
+
+    .suggestions-heading h2 {
+        font-size: 27px;
+    }
+
+    .public-suggestion-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px;
+    }
+
+    .public-suggestion-card p {
+        font-size: 18px;
+    }
+
+}
+/* FORCE STATUS BADGE COLORS */
+
+.public-suggestion-card .suggestion-status {
+    display: inline-block !important;
+    padding: 9px 17px !important;
+    border-radius: 25px !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+}
+
+/* GREEN - ADDED */
+
+.public-suggestion-card .status-added {
+    background-color: #d8f1df !important;
+    color: #21643a !important;
+    border: 1px solid #a4d5b1 !important;
+}
+
+/* YELLOW - PENDING */
+
+.public-suggestion-card .status-pending {
+    background-color: #fff0bd !important;
+    color: #805b0c !important;
+    border: 1px solid #e9cf75 !important;
+}
+
+/* RED - REJECTED */
+
+.public-suggestion-card .status-rejected {
+    background-color: #ffe0e0 !important;
+    color: #a52e35 !important;
+    border: 1px solid #e9aaaa !important;
+}
+/* Community-approved bakery items */
+
+.community-bakery-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 65px;
+    max-width: 110px;
+    padding: 8px;
+    text-align: center;
+    animation: bakeryItemAppear 0.5s ease;
+}
+
+.community-bakery-item span {
+    font-size: 35px;
+}
+
+.community-bakery-item small {
+    font-size: 10px;
+    font-weight: 600;
+    color: #3b2419;
+    overflow-wrap: anywhere;
+}
+
+@keyframes bakeryItemAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+/* Fix community bakery item names */
+
+.shelf .community-bakery-item {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    min-width: 90px;
+    height: auto;
+    padding: 8px 4px;
+    gap: 6px;
+    overflow: visible;
+    text-align: center;
+}
+
+.shelf .community-bakery-item span {
+    display: block;
+    font-size: 32px;
+}
+
+.shelf .community-bakery-item small {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #3b2419 !important;
+    font-size: 11px !important;
+    font-weight: bold;
+    line-height: 1.4;
+    width: 100%;
+    overflow-wrap: anywhere;
+    text-align: center;
 }
